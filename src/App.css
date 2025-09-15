@@ -1,0 +1,92 @@
+/* Global */
+body,
+html,
+#root {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+.app-container {
+  text-align: center;
+  color: #333;
+}
+
+/* Header Logos */
+.header {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.logo-link {
+  display: inline-block;
+  transition: transform 0.3s;
+}
+
+.logo-link:hover {
+  transform: scale(1.2) rotate(10deg);
+}
+
+.logo {
+  height: 80px;
+  width: 80px;
+}
+
+/* Main card */
+.main-card {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  max-width: 400px;
+  margin: auto;
+}
+
+.title {
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: #222;
+}
+
+/* Count button */
+.card {
+  margin-bottom: 20px;
+}
+
+.count-btn {
+  background: linear-gradient(90deg, #36D1DC 0%, #5B86E5 100%);
+  border: none;
+  padding: 15px 30px;
+  color: #fff;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.count-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.read-the-docs {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 20px;
+}
+
+code {
+  background-color: #f4f4f4;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: monospace;
+}
